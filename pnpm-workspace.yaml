@@ -1,0 +1,3 @@
+onlyBuiltDependencies:
+  - '@seydx/node-av-darwin-arm64'
+  - node-av

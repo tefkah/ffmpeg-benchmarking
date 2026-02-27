@@ -1,0 +1,25 @@
+{
+  "name": "ffmpeg-benchmarking",
+  "version": "1.0.0",
+  "type": "module",
+  "description": "",
+  "scripts": {
+    "bench": "vitest bench",
+    "bench:cli": "vitest bench src/bench/cli.bench.ts",
+    "bench:node-av": "vitest bench src/bench/node-av.bench.ts",
+    "bench:ffmpeg-stream": "vitest bench src/bench/ffmpeg-stream.bench.ts"
+  },
+  "keywords": [],
+  "author": "Thomas F. K. Jorna",
+  "license": "MIT",
+  "packageManager": "pnpm@10.26.1",
+  "dependencies": {
+    "ffmpeg-stream": "^1.0.1",
+    "node-av": "^5.2.2"
+  },
+  "devDependencies": {
+    "@types/node": "^25.3.2",
+    "typescript": "^5.9.3",
+    "vitest": "^4.0.18"
+  }
+}
